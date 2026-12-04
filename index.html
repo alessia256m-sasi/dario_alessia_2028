@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="it">
 <head>
@@ -23,13 +24,9 @@
       --white: #fffefa;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       margin: 0;
@@ -39,22 +36,16 @@
       font-weight: 300;
     }
 
-    body.no-scroll {
-      overflow: hidden;
-    }
+    body.no-scroll { overflow: hidden; }
 
-    button, input, select, textarea {
-      font: inherit;
-    }
+    button, input, select, textarea { font: inherit; }
 
     a {
       color: inherit;
       text-decoration: none;
     }
 
-    .serif {
-      font-family: 'Cormorant Garamond', serif;
-    }
+    .serif { font-family: 'Cormorant Garamond', serif; }
 
     /* OPENING ENVELOPE */
 
@@ -63,8 +54,7 @@
       display: grid;
       place-items: center;
       padding: 30px 20px;
-      background:
-        radial-gradient(ellipse at center, #fffefa 0%, #eee9dc 100%);
+      background: radial-gradient(ellipse at center, #fffefa 0%, #eee9dc 100%);
       transition: opacity 1s ease, visibility 1s ease;
     }
 
@@ -95,9 +85,7 @@
       position: relative;
       background: #e9e1d2;
       border: 1px solid #d5c7ae;
-      box-shadow:
-        0 25px 55px #5c533022,
-        inset 0 0 0 7px #f4eee2;
+      box-shadow: 0 25px 55px #5c533022, inset 0 0 0 7px #f4eee2;
       cursor: pointer;
       perspective: 1000px;
       overflow: visible;
@@ -152,10 +140,7 @@
       border: 1px solid #c5a96f;
       outline: 1px solid #c5a96f;
       outline-offset: 4px;
-      box-shadow:
-        0 5px 16px #443b2d44,
-        inset 0 2px 5px #ffffff30,
-        inset 0 -4px 8px #26332355;
+      box-shadow: 0 5px 16px #443b2d44, inset 0 2px 5px #ffffff30, inset 0 -4px 8px #26332355;
       transition: opacity .4s, transform .4s;
     }
 
@@ -248,9 +233,7 @@
       animation: reveal 1.3s ease both;
     }
 
-    .website.visible {
-      display: block;
-    }
+    .website.visible { display: block; }
 
     @keyframes reveal {
       from { opacity: 0; transform: translateY(18px); }
@@ -272,6 +255,8 @@
       text-shadow: 0 1px 8px #0005;
     }
 
+    /* HERO: FIRST PHOTOGRAPH */
+
     .hero {
       min-height: 100svh;
       display: flex;
@@ -283,7 +268,7 @@
       color: white;
       background:
         linear-gradient(#26372a55, #26372a35),
-        url('https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=2000&q=85')
+        url("data:image/webp;base64,PRIMA_IMMAGINE_BASE64_DA_INSERIRE")
         center/cover no-repeat;
     }
 
@@ -350,13 +335,8 @@
       text-transform: uppercase;
     }
 
-    .nav a {
-      transition: color .3s;
-    }
-
-    .nav a:hover {
-      color: #d8c49b;
-    }
+    .nav a { transition: color .3s; }
+    .nav a:hover { color: #d8c49b; }
 
     /* GENERAL SECTIONS */
 
@@ -402,9 +382,7 @@
 
     /* COUNTDOWN */
 
-    .countdown-section {
-      background: var(--cream);
-    }
+    .countdown-section { background: var(--cream); }
 
     .countdown {
       display: flex;
@@ -413,9 +391,7 @@
       margin-top: 38px;
     }
 
-    .count-item {
-      min-width: 55px;
-    }
+    .count-item { min-width: 55px; }
 
     .count-number {
       font-family: 'Cormorant Garamond', serif;
@@ -432,9 +408,7 @@
 
     /* DETAILS */
 
-    .details-section {
-      background: var(--paper);
-    }
+    .details-section { background: var(--paper); }
 
     .detail-card {
       max-width: 550px;
@@ -461,7 +435,7 @@
       font-size: 23px;
     }
 
-    /* LANDSCAPE */
+    /* LANDSCAPE: PONTE DEL CIOLO */
 
     .landscape {
       min-height: 380px;
@@ -471,7 +445,7 @@
       color: white;
       background:
         linear-gradient(#283c3155, #283c3155),
-        url('https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1800&q=85')
+        url('https://maracafotografia.com/wp-content/uploads/2024/03/ponte-ciolo-leuca-location-gibo-1.webp')
         center/cover no-repeat;
     }
 
@@ -488,9 +462,7 @@
 
     /* RSVP */
 
-    .rsvp-section {
-      background: var(--cream);
-    }
+    .rsvp-section { background: var(--cream); }
 
     .rsvp-form {
       max-width: 510px;
@@ -571,17 +543,11 @@
         font-size: 8px;
       }
 
-      section {
-        padding: 70px 20px;
-      }
+      section { padding: 70px 20px; }
 
-      .hero {
-        background-position: center;
-      }
+      .hero { background-position: center; }
 
-      .detail-card {
-        padding: 28px 15px;
-      }
+      .detail-card { padding: 28px 15px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -668,14 +634,10 @@
 
     <main>
 
-      <!-- INTRODUCTION -->
-
       <section id="noi">
         <div class="section-inner">
           <div class="section-label">Con immensa gioia</div>
-
           <h2>Una storia da celebrare</h2>
-
           <div class="divider"></div>
 
           <p class="intro-text">
@@ -687,10 +649,7 @@
           </p>
 
           <div class="divider"></div>
-
-          <p class="intro-text">
-            Saremo felici di avervi accanto.
-          </p>
+          <p class="intro-text">Saremo felici di avervi accanto.</p>
         </div>
       </section>
 
@@ -699,7 +658,6 @@
       <section class="countdown-section" id="quando">
         <div class="section-inner">
           <div class="section-label">Il conto alla rovescia</div>
-
           <h2>Verso il nostro sì</h2>
 
           <p class="intro-text">
@@ -735,9 +693,7 @@
       <section class="details-section" id="dove">
         <div class="section-inner">
           <div class="section-label">Save the date</div>
-
           <h2>Il nostro giorno</h2>
-
           <div class="divider"></div>
 
           <div class="detail-card">
@@ -781,7 +737,6 @@
       <section class="rsvp-section" id="rsvp">
         <div class="section-inner">
           <div class="section-label">La vostra presenza è importante</div>
-
           <h2>Ci sarete?</h2>
 
           <p class="intro-text">
@@ -800,21 +755,12 @@
 
             <label>
               Nome e cognome
-              <input
-                type="text"
-                name="name"
-                placeholder="Il vostro nome"
-                required
-              >
+              <input type="text" name="name" placeholder="Il vostro nome" required>
             </label>
 
             <label>
               Email
-              <input
-                type="email"
-                name="email"
-                placeholder="La vostra email"
-              >
+              <input type="email" name="email" placeholder="La vostra email">
             </label>
 
             <label>
@@ -839,15 +785,10 @@
 
             <label>
               Allergie o altre esigenze
-              <textarea
-                name="notes"
-                rows="3"
-                placeholder="Scrivete qui..."
-              ></textarea>
+              <textarea name="notes" rows="3" placeholder="Scrivete qui..."></textarea>
             </label>
 
             <button type="submit">INVIA LA RISPOSTA</button>
-
           </form>
 
           <p id="message" aria-live="polite"></p>
@@ -860,14 +801,9 @@
 
     <footer>
       <div class="footer-names">Alessia & Dario</div>
-
       <div class="divider"></div>
-
       <p>3 Giugno 2028 · Santa Maria di Leuca</p>
-
-      <p style="margin-top:25px">
-        Con amore
-      </p>
+      <p style="margin-top:25px">Con amore</p>
     </footer>
 
   </div>
@@ -897,7 +833,7 @@
     }
 
     // WEDDING COUNTDOWN
-    // Date: 3 June 2028, local Italian time
+    // 3 June 2028, local Italian time
 
     function updateCountdown() {
       const weddingDate = new Date(2028, 5, 3, 0, 0, 0);
